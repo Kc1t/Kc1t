@@ -4,9 +4,9 @@
 
 I've been waiting for you... *(glad you finally made it.)*
 
-I'm **Kauã Miguel**, a 20-year-old Brazilian Full Stack Developer with a soft spot for the frontend. I've been writing code since I was 14, back when I (sort of) gave up on design because my machine couldn't run design software, but could happily run HTML and JavaScript.
+I'm **Kauã Miguel**, a Brazilian software engineer focused on applied AI: AI agents, MCP and local LLMs. I build the tools I use every day: [**Alethe**](https://github.com/Kc1t/alethe-agents) (1.2k ⭐), a local-first desktop workspace for running Claude Code, Codex and other coding agents side by side, and [**CanIRunAI**](https://canirunai.kc1t.com), which detects your hardware and shows which AI models you can run locally with Ollama, LM Studio or LocalAI. I've been writing code since I was 14, back when my machine couldn't run design software but happily ran HTML and JavaScript.
 
-These days I build things for the web, with a growing interest in software architecture and cloud.
+On YouTube, at [**@kc_1t**](https://www.youtube.com/@kc_1t), I show AI agents doing real work: orchestration, MCP servers, voice agents and AI-built landing pages. More at [kc1t.com](https://kc1t.com).
 
 ## >_ About Me
 
