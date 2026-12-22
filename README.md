@@ -1,4 +1,4 @@
-[![Header](https://ik.imagekit.io/z3fr9lhps/Portfolio/GithubBanner.png?updatedAt=1715471052173 "Header")](https://github.com/kc1t)
+[![Header](assets/banner.png "Header")](https://github.com/kc1t)
 
 ## <img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" height="32px"/> >_ Ah, Hello!
 
