@@ -18,8 +18,6 @@ On YouTube, at [**@kc_1t**](https://www.youtube.com/@kc_1t), I show AI agents do
 
 ## 🎬 >_ Most Watched Videos
 
-*In Portuguese.*
-
 <table>
   <tr>
     <td align="center" width="33%">
@@ -47,8 +45,6 @@ On YouTube, at [**@kc_1t**](https://www.youtube.com/@kc_1t), I show AI agents do
 </table>
 
 ## 📝 >_ Articles
-
-*In Portuguese.*
 
 <table>
   <tr>
