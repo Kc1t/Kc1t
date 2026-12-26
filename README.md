@@ -4,7 +4,7 @@
 
 I've been waiting for you... *(glad you finally made it.)*
 
-I'm **Kauã Miguel**, a Brazilian software engineer focused on applied AI: AI agents, MCP and local LLMs. I build the tools I use every day: [**Alethe**](https://github.com/Kc1t/alethe-agents) (1.2k ⭐), a local-first desktop workspace for running Claude Code, Codex and other coding agents side by side, and [**CanIRunAI**](https://canirunai.kc1t.com), which detects your hardware and shows which AI models you can run locally with Ollama, LM Studio or LocalAI. I've been writing code since I was 14, back when my machine couldn't run design software but happily ran HTML and JavaScript.
+I'm **Kauã Miguel**, a Brazilian software engineer focused on applied AI: AI agents, MCP and local LLMs. I build the tools I use every day: [**Alethe**](https://github.com/Kc1t/alethe-agents), a local-first desktop workspace for running Claude Code, Codex and other coding agents side by side, and [**CanIRunAI**](https://canirunai.kc1t.com), which detects your hardware and shows which AI models you can run locally with Ollama, LM Studio or LocalAI. I've been writing code since I was 14, back when my machine couldn't run design software but happily ran HTML and JavaScript.
 
 On YouTube, at [**@kc_1t**](https://www.youtube.com/@kc_1t), I show AI agents doing real work: orchestration, MCP servers, voice agents and AI-built landing pages. More at [kc1t.com](https://kc1t.com).
 
@@ -16,57 +16,61 @@ On YouTube, at [**@kc_1t**](https://www.youtube.com/@kc_1t), I show AI agents do
 * **2x AWS Certified** · **1x Azure Certified**
 * **C1 English** — Cambridge Linguaskill
 
-## 🎬 >_ Vídeos mais vistos
+## 🎬 >_ Most Watched Videos
+
+*In Portuguese.*
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://www.youtube.com/watch?v=fbSyFc-izIg"><img src="https://img.youtube.com/vi/fbSyFc-izIg/maxresdefault.jpg" width="100%" alt="Como Usar o REA: Engenharia Reversa com IA DE GRAÇA"/></a>
+      <a href="https://www.youtube.com/watch?v=fbSyFc-izIg"><img src="https://img.youtube.com/vi/fbSyFc-izIg/maxresdefault.jpg" width="100%" alt="How to Use REA: Free Reverse Engineering with AI"/></a>
       <br/>
-      <a href="https://www.youtube.com/watch?v=fbSyFc-izIg"><b>Como Usar o REA: Engenharia Reversa com IA DE GRAÇA</b></a>
+      <a href="https://www.youtube.com/watch?v=fbSyFc-izIg"><b>How to Use REA: Free Reverse Engineering with AI</b></a>
       <br/>
-      <sub>👁 234 mil visualizações</sub>
+      <sub>👁 300k+ views</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://www.youtube.com/watch?v=8jvrucR7QCU"><img src="https://img.youtube.com/vi/8jvrucR7QCU/maxresdefault.jpg" width="100%" alt="Pare de Usar 1 Agente de IA Por Vez: Orquestre Agentes de IA"/></a>
+      <a href="https://www.youtube.com/watch?v=8jvrucR7QCU"><img src="https://img.youtube.com/vi/8jvrucR7QCU/maxresdefault.jpg" width="100%" alt="Stop Using One AI Agent at a Time: Orchestrate Them"/></a>
       <br/>
-      <a href="https://www.youtube.com/watch?v=8jvrucR7QCU"><b>Pare de Usar 1 Agente de IA Por Vez: Orquestre Agentes de IA</b></a>
+      <a href="https://www.youtube.com/watch?v=8jvrucR7QCU"><b>Stop Using One AI Agent at a Time: Orchestrate Them</b></a>
       <br/>
-      <sub>👁 233 mil visualizações</sub>
+      <sub>👁 250k+ views</sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://www.youtube.com/watch?v=ujW-e6w3NQA"><img src="https://img.youtube.com/vi/ujW-e6w3NQA/maxresdefault.jpg" width="100%" alt="Como Orquestrar Agentes de IA com Uma Skill de Graça"/></a>
+      <a href="https://www.youtube.com/watch?v=ujW-e6w3NQA"><img src="https://img.youtube.com/vi/ujW-e6w3NQA/maxresdefault.jpg" width="100%" alt="How to Orchestrate AI Agents with a Free Skill"/></a>
       <br/>
-      <a href="https://www.youtube.com/watch?v=ujW-e6w3NQA"><b>Como Orquestrar Agentes de IA com Uma Skill de Graça</b></a>
+      <a href="https://www.youtube.com/watch?v=ujW-e6w3NQA"><b>How to Orchestrate AI Agents with a Free Skill</b></a>
       <br/>
-      <sub>👁 59 mil visualizações</sub>
+      <sub>👁 100k+ views</sub>
     </td>
   </tr>
 </table>
 
-## 📝 >_ Artigos
+## 📝 >_ Articles
+
+*In Portuguese.*
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://kc1t.com/pt-br/logs/hatrick-world-cup-hackathon-superteam"><img src="assets/cards/artigo-hatrick.jpg" width="100%" alt="Hatrick: o jogo feito de dados da Copa"/></a>
+      <a href="https://kc1t.com/pt-br/logs/como-orquestrar-agentes-de-ia"><img src="assets/cards/artigo-orquestrar-agentes.jpg" width="100%" alt="How to orchestrate AI agents: Claude Code, Codex and OpenCode together"/></a>
       <br/>
-      <a href="https://kc1t.com/pt-br/logs/hatrick-world-cup-hackathon-superteam"><b>Hatrick: o jogo feito de dados da Copa</b></a>
+      <a href="https://kc1t.com/pt-br/logs/como-orquestrar-agentes-de-ia"><b>How to orchestrate AI agents: Claude Code, Codex and OpenCode together</b></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://kc1t.com/pt-br/logs/ideathon-fiap-google-segundo-lugar"><img src="assets/cards/artigo-ideathon.jpg" width="100%" alt="Como um ideathon me levou ao Google"/></a>
+      <a href="https://kc1t.com/pt-br/logs/como-criar-um-servidor-mcp-do-zero"><img src="assets/cards/artigo-servidor-mcp.jpg" width="100%" alt="How to build an MCP server from scratch in TypeScript"/></a>
       <br/>
-      <a href="https://kc1t.com/pt-br/logs/ideathon-fiap-google-segundo-lugar"><b>Como um ideathon me levou ao Google</b></a>
+      <a href="https://kc1t.com/pt-br/logs/como-criar-um-servidor-mcp-do-zero"><b>How to build an MCP server from scratch in TypeScript</b></a>
     </td>
     <td align="center" width="33%">
-      <a href="https://kc1t.com/pt-br/logs/1000-dolares-meu-primeiro-hackathon-e-um-dos-maiores-desafios-que-ja-tive-como-dev"><img src="assets/cards/artigo-1000-dolares.jpg" width="100%" alt="1.000 dólares, meu primeiro hackathon (Kori)"/></a>
+      <a href="https://kc1t.com/pt-br/logs/1000-dolares-meu-primeiro-hackathon-e-um-dos-maiores-desafios-que-ja-tive-como-dev"><img src="assets/cards/artigo-1000-dolares.jpg" width="100%" alt="1,000 dollars: my first hackathon (Kori)"/></a>
       <br/>
-      <a href="https://kc1t.com/pt-br/logs/1000-dolares-meu-primeiro-hackathon-e-um-dos-maiores-desafios-que-ja-tive-como-dev"><b>1.000 dólares, meu primeiro hackathon (Kori)</b></a>
+      <a href="https://kc1t.com/pt-br/logs/1000-dolares-meu-primeiro-hackathon-e-um-dos-maiores-desafios-que-ja-tive-como-dev"><b>1,000 dollars: my first hackathon (Kori)</b></a>
     </td>
   </tr>
 </table>
 
-## 🚀 >_ Softwares
+## 🚀 >_ Software
 
 <table>
   <tr>
@@ -75,21 +79,21 @@ On YouTube, at [**@kc_1t**](https://www.youtube.com/@kc_1t), I show AI agents do
       <br/>
       <a href="https://github.com/Kc1t/alethe-agents"><b>Alethe Agents</b></a>
       <br/>
-      <sub>workspace desktop para agentes de código</sub>
+      <sub>desktop workspace for coding agents</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/Kc1t/alethe-orchestrate-skill"><img src="https://opengraph.githubassets.com/1/Kc1t/alethe-orchestrate-skill" width="100%" alt="Alethe Orchestrate Skill"/></a>
       <br/>
       <a href="https://github.com/Kc1t/alethe-orchestrate-skill"><b>Alethe Orchestrate Skill</b></a>
       <br/>
-      <sub>orquestra Codex, Claude Code e mais</sub>
+      <sub>orchestrates Codex, Claude Code and more</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/project-hattrick/hatrick"><img src="https://opengraph.githubassets.com/1/project-hattrick/hatrick" width="100%" alt="Hatrick"/></a>
       <br/>
       <a href="https://github.com/project-hattrick/hatrick"><b>Hatrick</b></a>
       <br/>
-      <sub>🏆 1º lugar em 2 trilhas do World Cup Hackathon</sub>
+      <sub>🏆 1st place in 2 tracks of the World Cup Hackathon</sub>
     </td>
   </tr>
 </table>
